@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DCD",
+    "ETE",
+    "IOI"
+  ],
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "C": { "item": "minecraft:compass" },
+    "E": { "item": "minecraft:emerald" },
+    "T": { "item": "minecraft:totem_of_undying" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "O": { "item": "minecraft:obsidian" }
+  },
+  "result": {
+    "id": "hermesmod:totem_of_keeping",
+    "count": 1
+  }
+}

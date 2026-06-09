@@ -1,0 +1,6 @@
+{
+  "_comment_purpose": "1.0.22: OR gate. Single visual state; POWER is internal redstone state only.",
+  "variants": {
+    "": { "model": "hermesmod:block/logic_gate_or" }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RCR",
+    "IEI",
+    "IOI"
+  ],
+  "key": {
+    "R": { "item": "minecraft:redstone_block" },
+    "C": { "item": "minecraft:comparator" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "E": { "item": "minecraft:compass" },
+    "O": { "item": "minecraft:observer" }
+  },
+  "result": {
+    "id": "hermesmod:wireless_link",
+    "count": 1
+  }
+}

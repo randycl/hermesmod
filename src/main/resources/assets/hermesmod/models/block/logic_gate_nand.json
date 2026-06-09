@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "hermesmod:block/logic_gate_nand"
+  }
+}

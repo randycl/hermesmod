@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DRD",
+    "ICI",
+    "DHD"
+  ],
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "R": { "item": "minecraft:redstone_torch" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "C": { "item": "minecraft:compass" },
+    "H": { "item": "minecraft:heart_of_the_sea" }
+  },
+  "result": {
+    "id": "hermesmod:magnet_ring",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GLG",
+    "ICI",
+    "DSD"
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "L": { "tag": "minecraft:logs" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "C": { "item": "minecraft:compass" },
+    "D": { "item": "minecraft:diamond" },
+    "S": { "item": "minecraft:stone" }
+  },
+  "result": {
+    "id": "hermesmod:ores_compass",
+    "count": 1
+  }
+}

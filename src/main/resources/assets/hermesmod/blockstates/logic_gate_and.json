@@ -1,0 +1,6 @@
+{
+  "_comment_purpose": "1.0.22: AND gate. Single visual state (cube with the AND texture); POWER (0-15) is internal redstone state with no face-texture variation. The block's redstone output is conveyed by the connected redstone dust / lamp, not by a face texture change (per the 1.0.21 lesson about overlay-plane fragility).",
+  "variants": {
+    "": { "model": "hermesmod:block/logic_gate_and" }
+  }
+}

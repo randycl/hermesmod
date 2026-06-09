@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LNL",
+    "RXR",
+    "SSS"
+  ],
+  "key": {
+    "L": { "tag": "minecraft:logs" },
+    "N": { "item": "minecraft:iron_nugget" },
+    "R": { "item": "minecraft:redstone" },
+    "X": { "item": "minecraft:lever" },
+    "S": { "item": "minecraft:stone" }
+  },
+  "result": {
+    "id": "hermesmod:logic_gate_nor",
+    "count": 1
+  }
+}

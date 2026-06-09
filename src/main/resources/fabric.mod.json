@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "hermesmod",
+  "version": "${version}",
+  "name": "Hermes Mod",
+  "description": "Quality-of-life and gameplay features: fast leaf decay, totem of keeping, ores compass, player radar, night vision toggle, vein miner, auto-respawn anchor, magnet ring, tree chopper ring, item sorter, logic gates, wireless redstone link, daylight detector plus.",
+  "authors": [
+    "Hermes"
+  ],
+  "contact": {
+    "homepage": "https://example.com/hermesmod",
+    "sources": "https://example.com/hermesmod"
+  },
+  "license": "MIT",
+  "icon": "assets/hermesmod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.hermes.hermesmod.HermesMod"
+    ],
+    "client": [
+      "com.hermes.hermesmod.client.HermesModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

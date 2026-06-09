@@ -1,0 +1,5 @@
+{
+  "multipart": [
+    { "apply": { "model": "hermesmod:block/item_sorter" } }
+  ]
+}

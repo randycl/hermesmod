@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GRG",
+    "CDC",
+    "DCD"
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "R": { "item": "minecraft:repeater" },
+    "C": { "item": "minecraft:daylight_detector" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "result": {
+    "id": "hermesmod:daylight_detector_plus",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hermesmod:block/wireless_link_receiver"
+  }
+}

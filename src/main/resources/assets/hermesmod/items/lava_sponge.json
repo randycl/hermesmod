@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hermesmod:block/lava_sponge"
+  }
+}

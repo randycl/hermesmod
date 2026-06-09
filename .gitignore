@@ -1,0 +1,15 @@
+.gradle/
+build/
+out/
+classes/
+*.iml
+.idea/
+.DS_Store
+*.log
+logs/
+run/
+__pycache__/
+*.pyc
+.envrc
+.env
+.env.*

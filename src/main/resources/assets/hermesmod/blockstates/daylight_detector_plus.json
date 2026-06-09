@@ -1,0 +1,100 @@
+{
+  "variants": {
+    "lit=false,threshold=0": {
+      "model": "hermesmod:block/daylight_detector_plus_off"
+    },
+    "lit=false,threshold=1": {
+      "model": "hermesmod:block/daylight_detector_plus_off"
+    },
+    "lit=false,threshold=2": {
+      "model": "hermesmod:block/daylight_detector_plus_off"
+    },
+    "lit=false,threshold=3": {
+      "model": "hermesmod:block/daylight_detector_plus_off"
+    },
+    "lit=false,threshold=4": {
+      "model": "hermesmod:block/daylight_detector_plus_off"
+    },
+    "lit=false,threshold=5": {
+      "model": "hermesmod:block/daylight_detector_plus_off"
+    },
+    "lit=false,threshold=6": {
+      "model": "hermesmod:block/daylight_detector_plus_off"
+    },
+    "lit=false,threshold=7": {
+      "model": "hermesmod:block/daylight_detector_plus_off"
+    },
+    "lit=false,threshold=8": {
+      "model": "hermesmod:block/daylight_detector_plus_off"
+    },
+    "lit=false,threshold=9": {
+      "model": "hermesmod:block/daylight_detector_plus_off"
+    },
+    "lit=false,threshold=10": {
+      "model": "hermesmod:block/daylight_detector_plus_off"
+    },
+    "lit=false,threshold=11": {
+      "model": "hermesmod:block/daylight_detector_plus_off"
+    },
+    "lit=false,threshold=12": {
+      "model": "hermesmod:block/daylight_detector_plus_off"
+    },
+    "lit=false,threshold=13": {
+      "model": "hermesmod:block/daylight_detector_plus_off"
+    },
+    "lit=false,threshold=14": {
+      "model": "hermesmod:block/daylight_detector_plus_off"
+    },
+    "lit=false,threshold=15": {
+      "model": "hermesmod:block/daylight_detector_plus_off"
+    },
+    "lit=true,threshold=0": {
+      "model": "hermesmod:block/daylight_detector_plus_lit"
+    },
+    "lit=true,threshold=1": {
+      "model": "hermesmod:block/daylight_detector_plus_lit"
+    },
+    "lit=true,threshold=2": {
+      "model": "hermesmod:block/daylight_detector_plus_lit"
+    },
+    "lit=true,threshold=3": {
+      "model": "hermesmod:block/daylight_detector_plus_lit"
+    },
+    "lit=true,threshold=4": {
+      "model": "hermesmod:block/daylight_detector_plus_lit"
+    },
+    "lit=true,threshold=5": {
+      "model": "hermesmod:block/daylight_detector_plus_lit"
+    },
+    "lit=true,threshold=6": {
+      "model": "hermesmod:block/daylight_detector_plus_lit"
+    },
+    "lit=true,threshold=7": {
+      "model": "hermesmod:block/daylight_detector_plus_lit"
+    },
+    "lit=true,threshold=8": {
+      "model": "hermesmod:block/daylight_detector_plus_lit"
+    },
+    "lit=true,threshold=9": {
+      "model": "hermesmod:block/daylight_detector_plus_lit"
+    },
+    "lit=true,threshold=10": {
+      "model": "hermesmod:block/daylight_detector_plus_lit"
+    },
+    "lit=true,threshold=11": {
+      "model": "hermesmod:block/daylight_detector_plus_lit"
+    },
+    "lit=true,threshold=12": {
+      "model": "hermesmod:block/daylight_detector_plus_lit"
+    },
+    "lit=true,threshold=13": {
+      "model": "hermesmod:block/daylight_detector_plus_lit"
+    },
+    "lit=true,threshold=14": {
+      "model": "hermesmod:block/daylight_detector_plus_lit"
+    },
+    "lit=true,threshold=15": {
+      "model": "hermesmod:block/daylight_detector_plus_lit"
+    }
+  }
+}

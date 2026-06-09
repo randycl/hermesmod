@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LDL",
+    "L L",
+    "LLL"
+  ],
+  "key": {
+    "L": { "tag": "minecraft:logs" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "result": {
+    "id": "hermesmod:tree_chopper_ring",
+    "count": 1
+  }
+}

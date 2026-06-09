@@ -1,0 +1,105 @@
+{
+  "_comment_purpose": [
+    "1.0.21: dropped the channel-indicator overlay. The block now",
+    "shows only the base cube (one of 4 visual states picked by",
+    "transmitter/bound/power). The CHANNEL state property still",
+    "exists on the block and the chat feedback still announces",
+    "the channel on right-click, but the block face no longer",
+    "renders a 4x4 LED indicator. Reason: the 16 overlay models",
+    "and the 256x16 sprite sheet produced the missing-model",
+    "purple/black checker on this user's 1.21.4 setup, even after",
+    "three successive rewrites (1.0.17, 1.0.18, 1.0.19). Going",
+    "back to the simple cube makes the texture load reliably.",
+    "",
+    "The 16 channel-indicator model files and the",
+    "wireless_link_channel_indicators.png sprite sheet were",
+    "deleted as part of this revert; the generator script",
+    "tools/gen_channel_indicator_models.py is kept for reference",
+    "but no longer produces any files.",
+    "",
+    "1.0.29 fix: the previous version used the yarn-1.21.4",
+    "'power|1-15': '' range syntax in a multipart when clause.",
+    "Vanilla's MultipartWhen parser in some 1.21.4 modded loaders",
+    "rejects the '|' range form in the key name with",
+    "'Unknown property power|1-15', and the entire blockstate",
+    "fails to load — every variant then falls through to the",
+    "purple/black missing-model checker. The fix is to enumerate",
+    "the 15 non-zero POWER values explicitly. All 15 entries",
+    "point at the same powered-transmitter model, so the visual",
+    "result is identical; the JSON is just longer."
+  ],
+  "multipart": [
+    {
+      "apply": { "model": "hermesmod:block/wireless_link_receiver" },
+      "when": { "transmitter": "false", "bound": "false" }
+    },
+    {
+      "apply": { "model": "hermesmod:block/wireless_link_receiver_bound" },
+      "when": { "transmitter": "false", "bound": "true" }
+    },
+    {
+      "apply": { "model": "hermesmod:block/wireless_link_transmitter" },
+      "when": { "transmitter": "true", "power": "0" }
+    },
+    {
+      "apply": { "model": "hermesmod:block/wireless_link_transmitter_powered" },
+      "when": { "transmitter": "true", "power": "1" }
+    },
+    {
+      "apply": { "model": "hermesmod:block/wireless_link_transmitter_powered" },
+      "when": { "transmitter": "true", "power": "2" }
+    },
+    {
+      "apply": { "model": "hermesmod:block/wireless_link_transmitter_powered" },
+      "when": { "transmitter": "true", "power": "3" }
+    },
+    {
+      "apply": { "model": "hermesmod:block/wireless_link_transmitter_powered" },
+      "when": { "transmitter": "true", "power": "4" }
+    },
+    {
+      "apply": { "model": "hermesmod:block/wireless_link_transmitter_powered" },
+      "when": { "transmitter": "true", "power": "5" }
+    },
+    {
+      "apply": { "model": "hermesmod:block/wireless_link_transmitter_powered" },
+      "when": { "transmitter": "true", "power": "6" }
+    },
+    {
+      "apply": { "model": "hermesmod:block/wireless_link_transmitter_powered" },
+      "when": { "transmitter": "true", "power": "7" }
+    },
+    {
+      "apply": { "model": "hermesmod:block/wireless_link_transmitter_powered" },
+      "when": { "transmitter": "true", "power": "8" }
+    },
+    {
+      "apply": { "model": "hermesmod:block/wireless_link_transmitter_powered" },
+      "when": { "transmitter": "true", "power": "9" }
+    },
+    {
+      "apply": { "model": "hermesmod:block/wireless_link_transmitter_powered" },
+      "when": { "transmitter": "true", "power": "10" }
+    },
+    {
+      "apply": { "model": "hermesmod:block/wireless_link_transmitter_powered" },
+      "when": { "transmitter": "true", "power": "11" }
+    },
+    {
+      "apply": { "model": "hermesmod:block/wireless_link_transmitter_powered" },
+      "when": { "transmitter": "true", "power": "12" }
+    },
+    {
+      "apply": { "model": "hermesmod:block/wireless_link_transmitter_powered" },
+      "when": { "transmitter": "true", "power": "13" }
+    },
+    {
+      "apply": { "model": "hermesmod:block/wireless_link_transmitter_powered" },
+      "when": { "transmitter": "true", "power": "14" }
+    },
+    {
+      "apply": { "model": "hermesmod:block/wireless_link_transmitter_powered" },
+      "when": { "transmitter": "true", "power": "15" }
+    }
+  ]
+}
